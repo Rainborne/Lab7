@@ -1,0 +1,15 @@
+---
+
+title: "Ramtin's Quick Guide to Becoming Chubby"
+description: "Food is either healthy or delicious. Choose delicious."
+author: "Ramtin Ranjpour"
+date: "2026-02-18"
+categories: [#ChubbyLife, delicious food, R]
+image: "ChubbyRamtin.jpg"          # shows on the listing page
+draft: false                    # set true to hide while working
+
+---
+
+## Introduction
+
+This post explores Ramtin's life as Exhibit A of how to become a chubby boy...
